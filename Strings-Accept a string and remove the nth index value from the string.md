@@ -16,7 +16,19 @@ To write a Python program that accepts a string and removes the character at a s
 
 ## 💻 Program
 Add Code Here
+```
+string=input()
+n=int(input())
+es=''
+for i in range(len(string)):
+    if i!=n:
+        es+=string[i]
+print(es)
+```
 
 ## Output
+<img width="311" height="238" alt="image" src="https://github.com/user-attachments/assets/bca37c63-6180-44dc-8ca8-6c58d9056c33" />
+
 
 ## Result
+Successfully wrote a Python program that accepts a string and removes the character at a specified index.
